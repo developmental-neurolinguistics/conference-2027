@@ -205,39 +205,108 @@ h2 {
 }
 
 /* =================================
-   7. TOPIC CARDS
+/* =================================
+   7. CALL FOR PAPERS
 ================================= */
 
-.cards {
+.cfp-intro {
+  max-width: 850px;
+  margin-bottom: 35px;
+}
+
+.cfp-intro p {
+  margin-bottom: 20px;
+}
+
+.cfp-block {
+  margin-top: 40px;
+}
+
+.cfp-block h3 {
+  color: var(--teal);
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.cfp-list {
+  padding-left: 22px;
+  max-width: 800px;
+}
+
+.cfp-list li {
+  margin-bottom: 10px;
+}
+
+.dates {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.date-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--seafoam);
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.date-card strong {
+  display: block;
+  color: var(--teal);
+  margin-bottom: 8px;
+}
+
+.date-card span {
+  font-size: 15px;
+}
+
+.submission {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 5px solid var(--coral);
+  margin-top: 20px;
+}
+
+.submission a {
+  color: var(--teal);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.speaker-list,
+.organizer-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 15px;
-  margin-top: 30px;
+  margin-top: 20px;
 }
 
-.card {
-  padding: 25px;
-  border-radius: 8px;
+.person {
   background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
   border: 1px solid var(--border);
+}
+
+.person strong {
   color: var(--teal);
-  font-weight: bold;
+  display: block;
 }
 
-.card:nth-child(2) {
-  border-top: 4px solid var(--seafoam);
+.person span {
+  color: var(--muted);
+  font-size: 14px;
 }
 
-.card:nth-child(3) {
-  border-top: 4px solid var(--coral);
-}
-
-.card:nth-child(4) {
-  border-top: 4px solid var(--yellow);
-}
-
-.card:nth-child(1) {
-  border-top: 4px solid var(--teal);
+@media (max-width: 700px) {
+  .dates,
+  .speaker-list,
+  .organizer-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* =================================
@@ -327,10 +396,6 @@ footer {
     height: 200px;
   }
 
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
   section {
     padding: 55px 0;
   }
@@ -356,7 +421,7 @@ footer {
 
     <div class="links">
       <a href="#about">About</a>
-      <a href="#topics">Topics</a>
+      <a href="#call-for-papers">Call for Papers</a>
       <a href="#programme">Programme</a>
       <a href="#speakers">Speakers</a>
       <a href="#registration">Registration</a>
@@ -419,39 +484,297 @@ footer {
 
 
 <!-- =================================
-     TOPICS
+     CALL FOR PAPERS
 ================================= -->
 
-<section id="topics">
+<section id="call-for-papers">
   <div class="container">
 
-    <div class="section-label">02 / Research</div>
+    <div class="section-label">02 / Call for Papers</div>
 
-    <h2>Conference Topics</h2>
+    <h2>Call for Papers</h2>
 
-    <div class="cards">
+    <div class="cfp-intro">
 
-      <div class="card">
-        Language Development
+      <p>
+        How does the brain support language acquisition and language
+        processing in children? And how, in turn, does language
+        experience shape brain development?
+      </p>
+
+      <p>
+        While the process of language acquisition is unfolding,
+        the brain is simultaneously undergoing profound development
+        and reorganization, and these reorganization processes both
+        affect and are affected by children's linguistic experience.
+      </p>
+
+      <p>
+        For adults, neurolinguistic research has built up a
+        comprehensive body of knowledge about the neural networks
+        engaged in language processing and about the language
+        disorders that specific types of brain damage may cause.
+        For children, our knowledge is much more limited, and it is
+        uncertain to which degree adult-based neural models can
+        account for child language disorders at different stages
+        of development.
+      </p>
+
+      <p>
+        Understanding the neural basis of language acquisition and
+        processing across development, from infancy over childhood
+        and into adolescence, will also provide a frame for
+        investigating in which ways neurolinguistic development
+        may unfold differently in children with disordered language,
+        such as children with developmental language disorders
+        (DLD), children with acquired brain injury or children with
+        syndromes such as Klinefelter syndrome.
+      </p>
+
+      <p>
+        The majority of neurolinguistic studies on both adult and
+        child language have focused on neocortical structures and
+        processes, whereas the role of subcortical structures and
+        the cerebellum is less investigated.
+      </p>
+
+      <p>
+        As for subcortical structures, such as the hippocampus and
+        the basal ganglia network, a growing body of research is
+        beginning to shed light on their involvement in language
+        learning and processing, especially as viewed from the
+        perspective of language difficulties in children with DLD.
+      </p>
+
+      <p>
+        As for the cerebellum, it has typically been excluded as a
+        region of interest in neurolinguistic studies of both typical
+        development and child language disorders, impeding evaluation
+        of its role. For adults, however, clinical and experimental
+        studies demonstrate cerebellar involvement in language
+        processing, with reciprocal links between cerebellar and
+        neocortical language processing areas.
+      </p>
+
+      <p>
+        For children, little is known about the role of the
+        cerebellum in language across development, but the last few
+        years have seen a burst in studies investigating its role
+        from the perspective of children undergoing cerebellar
+        tumour resection.
+      </p>
+
+      <p>
+        Neurolinguistic research on neocortical, subcortical and
+        cerebellar brain support for language acquisition and
+        language processing in children has developed in independent
+        research traditions, with separate research methods and
+        sparse interaction between the branches.
+      </p>
+
+      <p>
+        A central aim of this First International Conference on
+        Developmental Neurolinguistics is to provide a forum for
+        researchers in separate branches of developmental
+        neurolinguistics to meet and interact and to inspire future
+        collaborations across these branches.
+      </p>
+
+      <p>
+        In this spirit, we invite contributions focusing on
+        different brain regions (neocortical, subcortical,
+        cerebellar), different populations (typical development,
+        developmental disorders, brain damage) and different ages,
+        from infancy over childhood to adolescence, and using
+        different methodologies (e.g., fNIRS, fMRI, EEG,
+        lesion-symptom mapping).
+      </p>
+
+    </div>
+
+
+    <!-- SUBJECTS -->
+
+    <div class="cfp-block">
+
+      <h3>Subjects</h3>
+
+      <p>
+        We encourage proposals including, but not limited to,
+        neurolinguistic studies of:
+      </p>
+
+      <ul class="cfp-list">
+
+        <li>Language acquisition and processing in typical development</li>
+
+        <li>Language acquisition and processing in DLD</li>
+
+        <li>Language and speech in children with brain injury, including brain tumours</li>
+
+        <li>Language development in Klinefelter, Williams and Down Syndrome</li>
+
+        <li>The neurobiology of language development</li>
+
+        <li>Effects of language experience on brain development</li>
+
+        <li>Effects of sensory-motor experience on language development</li>
+
+        <li>Language acquisition and processing in bilingual children</li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- IMPORTANT DATES -->
+
+    <div class="cfp-block">
+
+      <h3>Important Dates</h3>
+
+      <div class="dates">
+
+        <div class="date-card">
+          <strong>Abstract Submission Deadline</strong>
+          <span>1 February 2027</span>
+        </div>
+
+        <div class="date-card">
+          <strong>Notification of Acceptance</strong>
+          <span>19 March 2027</span>
+        </div>
+
+        <div class="date-card">
+          <strong>Conference</strong>
+          <span>7–8 June 2027</span>
+        </div>
+
       </div>
 
-      <div class="card">
-        Neurolinguistics
+    </div>
+
+
+    <!-- ABSTRACT SUBMISSION -->
+
+    <div class="cfp-block">
+
+      <h3>Abstract Submission</h3>
+
+      <div class="submission">
+
+        <p>
+          Anonymous abstracts of 200–300 words must be submitted
+          via e-mail as an attachment (Word or PDF).
+        </p>
+
+        <p>
+          <strong>Submission email:</strong><br>
+          <a href="mailto:developmental-neurolinguistics@hum.ku.dk">
+            developmental-neurolinguistics@hum.ku.dk
+          </a>
+        </p>
+
+        <p>
+          <strong>Email subject:</strong><br>
+          ICDN abstract submission
+        </p>
+
+        <p>
+          In the body of the e-mail, please include the following
+          information:
+        </p>
+
+        <ol>
+          <li>Title of the paper</li>
+          <li>Author name(s)</li>
+          <li>Author affiliation(s)</li>
+          <li>Author e-mail address(es)</li>
+        </ol>
+
+        <a
+          class="button"
+          href="mailto:developmental-neurolinguistics@hum.ku.dk?subject=ICDN%20abstract%20submission">
+          Submit Your Abstract
+        </a>
+
       </div>
 
-      <div class="card">
-        Neurocognitive Development
+    </div>
+
+
+    <!-- INVITED SPEAKERS -->
+
+    <div class="cfp-block">
+
+      <h3>Invited Speakers</h3>
+
+      <div class="speaker-list">
+
+        <div class="person">
+          <strong>Cheslie C. Klein</strong>
+          <span>Technische Universität Nürnberg</span>
+        </div>
+
+        <div class="person">
+          <strong>Perrine Brusini</strong>
+          <span>University of Liverpool</span>
+        </div>
+
+        <div class="person">
+          <strong>Vânia de Aguiar</strong>
+          <span>Rijksuniversiteit Groningen</span>
+        </div>
+
       </div>
 
-      <div class="card">
-        Language and Cognition
+    </div>
+
+
+    <!-- ORGANIZERS -->
+
+    <div class="cfp-block">
+
+      <h3>Conference Organizers</h3>
+
+      <div class="organizer-list">
+
+        <div class="person">
+          <strong>Ditte Boeg Thomsen</strong>
+          <span>
+            University of Copenhagen<br>
+            <a href="mailto:ditte.boeg@hum.ku.dk">
+              ditte.boeg@hum.ku.dk
+            </a>
+          </span>
+        </div>
+
+        <div class="person">
+          <strong>Solvej Wilbrandt Jæger</strong>
+          <span>
+            University of Copenhagen<br>
+            <a href="mailto:swj@hum.ku.dk">
+              swj@hum.ku.dk
+            </a>
+          </span>
+        </div>
+
+        <div class="person">
+          <strong>Annesofie Ishøy Nielsen</strong>
+          <span>
+            University of Copenhagen<br>
+            <a href="mailto:ain@hum.ku.dk">
+              ain@hum.ku.dk
+            </a>
+          </span>
+        </div>
+
       </div>
 
     </div>
 
   </div>
 </section>
-
 
 <!-- =================================
      PROGRAMME
