@@ -4,112 +4,446 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Conference 2027</title>
+
+  <title>First International Conference on Developmental Neurolinguistics</title>
+
+  <meta name="description" content="First International Conference on Developmental Neurolinguistics, 7–8 June 2027, Copenhagen, Denmark.">
+
   <style>
+    :root {
+      --navy: #20344b;
+      --blue: #647d96;
+      --ink: #29333d;
+      --muted: #687581;
+      --paper: #faf9f6;
+      --line: #e4e3df;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      color: #202b3c;
-      line-height: 1.6;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.75;
     }
 
-    header {
-      background: #17243b;
-      color: white;
-      text-align: center;
-      padding: 90px 20px;
+    a {
+      color: inherit;
     }
 
-    header h1 {
-      font-size: 42px;
+    .container {
+      width: min(1100px, 88%);
+      margin: auto;
     }
+
+    /* Navigation */
 
     nav {
-      background: #263650;
-      padding: 15px;
-      text-align: center;
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
     }
 
-    nav a {
-      color: white;
-      margin: 0 15px;
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 15px;
+      font-weight: bold;
       text-decoration: none;
+      max-width: 260px;
+      line-height: 1.35;
     }
 
-    section {
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      text-decoration: none;
+      color: var(--muted);
+      letter-spacing: 0.4px;
+    }
+
+    .nav-links a:hover {
+      color: var(--navy);
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 105px 0 95px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    h1 {
       max-width: 900px;
-      margin: auto;
-      padding: 50px 20px;
+      margin: 24px 0;
+      color: var(--navy);
+      font-size: clamp(36px, 6vw, 67px);
+      line-height: 1.13;
+      font-weight: normal;
+      letter-spacing: -1.5px;
+    }
+
+    .subtitle {
+      font-size: 21px;
+      color: var(--muted);
+      margin: 0 0 32px;
+    }
+
+    .event-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 35px;
+      margin: 35px 0;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      color: var(--navy);
+    }
+
+    .event-details span {
+      border-left: 2px solid var(--blue);
+      padding-left: 12px;
     }
 
     .button {
       display: inline-block;
-      background: #e6a84b;
-      color: #17243b;
-      padding: 12px 25px;
-      border-radius: 6px;
+      padding: 13px 25px;
+      background: var(--navy);
+      color: white;
       text-decoration: none;
-      font-weight: bold;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    .button:hover {
+      background: var(--blue);
+    }
+
+    /* General sections */
+
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-label {
+      font-family: Arial, sans-serif;
+      color: var(--blue);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: 35px;
+      color: var(--navy);
+      font-weight: normal;
+      margin: 0 0 25px;
+      line-height: 1.25;
+    }
+
+    .intro {
+      max-width: 760px;
+      font-size: 17px;
+      color: var(--muted);
+    }
+
+    /* Research topics */
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 45px;
+      margin-top: 35px;
+    }
+
+    .topic {
+      border-top: 1px solid var(--line);
+      padding: 20px 0;
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    /* Programme */
+
+    .day {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .day h3 {
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: normal;
+    }
+
+    .day p {
+      color: var(--muted);
+    }
+
+    /* Speaker and venue */
+
+    .placeholder {
+      margin-top: 25px;
+      padding: 28px;
+      background: #f0efeb;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* Registration */
+
+    .registration {
+      background: #f0efeb;
+      padding: 65px;
+      margin-top: 15px;
+    }
+
+    .registration p {
+      color: var(--muted);
     }
 
     footer {
-      background: #17243b;
-      color: white;
-      text-align: center;
-      padding: 25px;
+      padding: 35px 0;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 700px) {
+      .nav-inner {
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 14px;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      .topics {
+        grid-template-columns: 1fr;
+      }
+
+      .registration {
+        padding: 30px 22px;
+      }
+
+      h2 {
+        font-size: 29px;
+      }
     }
   </style>
 </head>
+
 <body>
 
-  <header>
-    <h1>MY CONFERENCE 2027</h1>
-    <p>Ideas, Innovation and Inspiration</p>
-    <p>15–16 June 2027 | Copenhagen, Denmark</p>
-    <a href="#registration" class="button">Register Now</a>
-  </header>
-
   <nav>
-    <a href="#about">About</a>
-    <a href="#programme">Programme</a>
-    <a href="#speakers">Speakers</a>
-    <a href="#venue">Venue</a>
-    <a href="#registration">Registration</a>
+    <div class="container nav-inner">
+      <a class="brand" href="#">FIRST INTERNATIONAL CONFERENCE<br>
+      ON DEVELOPMENTAL NEUROLINGUISTICS</a>
+
+      <div class="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#topics">TOPICS</a>
+        <a href="#programme">PROGRAMME</a>
+        <a href="#speakers">SPEAKERS</a>
+        <a href="#registration">REGISTRATION</a>
+      </div>
+    </div>
   </nav>
 
-  <section id="about">
-    <h2>About the Conference</h2>
-    <p>Welcome to our conference! Join us for two days
-    of discussions, presentations and networking.</p>
-  </section>
+  <header class="hero">
+    <div class="container">
+      <div class="eyebrow">
+        International Academic Conference · 2027
+      </div>
 
-  <section id="programme">
-    <h2>Programme</h2>
-    <p>Our full conference programme will be announced soon.</p>
-  </section>
+      <h1>
+        First International Conference on Developmental Neurolinguistics
+      </h1>
 
-  <section id="speakers">
-    <h2>Speakers</h2>
-    <p>Meet our speakers and discover their work.</p>
-  </section>
+      <p class="subtitle">
+        Language and the Brain
+      </p>
 
-  <section id="venue">
-    <h2>Venue</h2>
-    <p>Join us in Copenhagen, Denmark.</p>
-  </section>
+      <div class="event-details">
+        <span>7–8 June 2027</span>
+        <span>Copenhagen, Denmark</span>
+        <span>Two-day conference</span>
+      </div>
 
-  <section id="registration">
-    <h2>Registration</h2>
-    <p>Registration details will be available soon.</p>
-    <a href="mailto:conference@example.com" class="button">
-      Contact Us
-    </a>
-  </section>
+      <a class="button" href="#about">DISCOVER THE CONFERENCE</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-label">01 / About</div>
+
+        <h2>About the Conference</h2>
+
+        <p class="intro">
+          The First International Conference on Developmental
+          Neurolinguistics brings together researchers and scholars
+          interested in the relationship between language and the
+          developing brain.
+        </p>
+
+        <p class="intro">
+          Taking place in Copenhagen on 7–8 June 2027, the conference
+          aims to provide an international forum for academic exchange,
+          discussion and collaboration across relevant research areas.
+        </p>
+      </div>
+    </section>
+
+    <section id="topics">
+      <div class="container">
+        <div class="section-label">02 / Research</div>
+
+        <h2>Conference Topics</h2>
+
+        <p class="intro">
+          Further information about the conference themes and
+          contributions will be announced here.
+        </p>
+
+        <div class="topics">
+          <div class="topic">Language development and the brain</div>
+          <div class="topic">Neurocognitive aspects of language</div>
+          <div class="topic">Developmental language processes</div>
+          <div class="topic">Language, cognition and communication</div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="programme">
+      <div class="container">
+        <div class="section-label">03 / Schedule</div>
+
+        <h2>Programme</h2>
+
+        <p class="intro">
+          The detailed conference programme will be announced
+          in due course.
+        </p>
+
+        <div class="day">
+          <h3>Monday, 7 June 2027</h3>
+          <p>Day 1 · Conference sessions and academic presentations</p>
+        </div>
+
+        <div class="day">
+          <h3>Tuesday, 8 June 2027</h3>
+          <p>Day 2 · Conference sessions and academic presentations</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="speakers">
+      <div class="container">
+        <div class="section-label">04 / Contributors</div>
+
+        <h2>Keynote Speakers</h2>
+
+        <p class="intro">
+          Information about keynote speakers and invited contributors
+          will be published here.
+        </p>
+
+        <div class="placeholder">
+          Speaker announcements coming soon.
+        </div>
+      </div>
+    </section>
+
+    <section id="venue">
+      <div class="container">
+        <div class="section-label">05 / Location</div>
+
+        <h2>Conference Venue</h2>
+
+        <p class="intro">
+          Copenhagen, Denmark
+        </p>
+
+        <p>
+          Join us in Copenhagen for two days of academic exchange
+          and discussion. Further information about the conference
+          venue, accommodation and travel will follow.
+        </p>
+      </div>
+    </section>
+
+    <section id="registration">
+      <div class="container">
+        <div class="registration">
+          <div class="section-label">06 / Participate</div>
+
+          <h2>Registration</h2>
+
+          <p>
+            Further information about registration, important dates
+            and participation will be announced soon.
+          </p>
+
+          <p>
+            We look forward to welcoming you to Copenhagen.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <footer>
-    <p>© 2027 My Conference. All rights reserved.</p>
+    <div class="container">
+      First International Conference on Developmental Neurolinguistics
+      <br>
+      Copenhagen, Denmark · 7–8 June 2027
+    </div>
   </footer>
 
 </body>
 </html>
-
