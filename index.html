@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -205,7 +204,6 @@ h2 {
 }
 
 /* =================================
-/* =================================
    7. CALL FOR PAPERS
 ================================= */
 
@@ -276,12 +274,20 @@ h2 {
   text-decoration: underline;
 }
 
+/* =================================
+   8. SPEAKERS AND ORGANIZERS
+================================= */
+
 .speaker-list,
 .organizer-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 15px;
   margin-top: 20px;
+}
+
+.speaker-list {
+  grid-template-columns: 1fr;
 }
 
 .person {
@@ -301,6 +307,61 @@ h2 {
   font-size: 14px;
 }
 
+/* Speaker profiles */
+
+.speaker-profile {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 22px;
+  align-items: start;
+  background: var(--white);
+  padding: 22px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.speaker-photo {
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: #EEECE6;
+  color: var(--muted);
+  border: 1px dashed #C9C9C1;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.speaker-info h3 {
+  margin: 0 0 5px;
+  color: var(--teal);
+  font-size: 20px;
+}
+
+.speaker-affiliation {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.speaker-bionote {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .speaker-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .speaker-photo {
+    min-height: 220px;
+  }
+}
+
 @media (max-width: 700px) {
   .dates,
   .speaker-list,
@@ -310,7 +371,7 @@ h2 {
 }
 
 /* =================================
-   8. PROGRAMME
+   9. PROGRAMME
 ================================= */
 
 .programme-day {
@@ -327,7 +388,7 @@ h2 {
 }
 
 /* =================================
-   9. PLACEHOLDER CONTENT
+   10. PLACEHOLDER CONTENT
 ================================= */
 
 .placeholder {
@@ -339,7 +400,7 @@ h2 {
 }
 
 /* =================================
-   10. REGISTRATION
+   11. REGISTRATION
 ================================= */
 
 .registration {
@@ -358,7 +419,7 @@ h2 {
 }
 
 /* =================================
-   11. FOOTER
+   12. FOOTER
 ================================= */
 
 footer {
@@ -369,7 +430,7 @@ footer {
 }
 
 /* =================================
-   12. MOBILE
+   13. MOBILE
 ================================= */
 
 @media (max-width: 700px) {
@@ -703,78 +764,9 @@ footer {
     </div>
 
 
-    <!-- INVITED SPEAKERS -->
-
-    <div class="cfp-block">
-
-      <h3>Invited Speakers</h3>
-
-      <div class="speaker-list">
-
-        <div class="person">
-          <strong>Cheslie C. Klein</strong>
-          <span>Technische Universität Nürnberg</span>
-        </div>
-
-        <div class="person">
-          <strong>Perrine Brusini</strong>
-          <span>University of Liverpool</span>
-        </div>
-
-        <div class="person">
-          <strong>Vânia de Aguiar</strong>
-          <span>Rijksuniversiteit Groningen</span>
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <!-- ORGANIZERS -->
-
-    <div class="cfp-block">
-
-      <h3>Conference Organizers</h3>
-
-      <div class="organizer-list">
-
-        <div class="person">
-          <strong>Ditte Boeg Thomsen</strong>
-          <span>
-            University of Copenhagen<br>
-            <a href="mailto:ditte.boeg@hum.ku.dk">
-              ditte.boeg@hum.ku.dk
-            </a>
-          </span>
-        </div>
-
-        <div class="person">
-          <strong>Solvej Wilbrandt Jæger</strong>
-          <span>
-            University of Copenhagen<br>
-            <a href="mailto:swj@hum.ku.dk">
-              swj@hum.ku.dk
-            </a>
-          </span>
-        </div>
-
-        <div class="person">
-          <strong>Annesofie Ishøy Nielsen</strong>
-          <span>
-            University of Copenhagen<br>
-            <a href="mailto:ain@hum.ku.dk">
-              ain@hum.ku.dk
-            </a>
-          </span>
-        </div>
-
-      </div>
-
-    </div>
-
   </div>
 </section>
+
 
 <!-- =================================
      PROGRAMME
@@ -812,8 +804,41 @@ footer {
 
     <h2>Speakers</h2>
 
-    <div class="placeholder">
-      Speaker announcements coming soon.
+    <div class="speaker-list">
+
+      <article class="speaker-profile">
+        <div class="speaker-photo" aria-label="Photo of Cheslie C. Klein">
+          Speaker photo
+        </div>
+        <div class="speaker-info">
+          <h3>Cheslie C. Klein</h3>
+          <p class="speaker-affiliation">Technische Universität Nürnberg</p>
+          <p class="speaker-bionote">Biographical note coming soon.</p>
+        </div>
+      </article>
+
+      <article class="speaker-profile">
+        <div class="speaker-photo" aria-label="Photo of Perrine Brusini">
+          Speaker photo
+        </div>
+        <div class="speaker-info">
+          <h3>Perrine Brusini</h3>
+          <p class="speaker-affiliation">University of Liverpool</p>
+          <p class="speaker-bionote">Biographical note coming soon.</p>
+        </div>
+      </article>
+
+      <article class="speaker-profile">
+        <div class="speaker-photo" aria-label="Photo of Vânia de Aguiar">
+          Speaker photo
+        </div>
+        <div class="speaker-info">
+          <h3>Vânia de Aguiar</h3>
+          <p class="speaker-affiliation">Rijksuniversiteit Groningen</p>
+          <p class="speaker-bionote">Biographical note coming soon.</p>
+        </div>
+      </article>
+
     </div>
 
   </div>
@@ -857,6 +882,55 @@ footer {
       <p>
         Registration information will be announced soon.
       </p>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =================================
+     CONFERENCE ORGANIZERS
+================================= -->
+
+<section id="organizers">
+  <div class="container">
+
+    <div class="section-label">07 / Organizing Committee</div>
+
+    <h2>Conference Organizers</h2>
+
+    <div class="organizer-list">
+
+      <div class="person">
+        <strong>Ditte Boeg Thomsen</strong>
+        <span>
+          University of Copenhagen<br>
+          <a href="mailto:ditte.boeg@hum.ku.dk">
+            ditte.boeg@hum.ku.dk
+          </a>
+        </span>
+      </div>
+
+      <div class="person">
+        <strong>Solvej Wilbrandt Jæger</strong>
+        <span>
+          University of Copenhagen<br>
+          <a href="mailto:swj@hum.ku.dk">
+            swj@hum.ku.dk
+          </a>
+        </span>
+      </div>
+
+      <div class="person">
+        <strong>Annesofie Ishøy Nielsen</strong>
+        <span>
+          University of Copenhagen<br>
+          <a href="mailto:ain@hum.ku.dk">
+            ain@hum.ku.dk
+          </a>
+        </span>
+      </div>
 
     </div>
 
