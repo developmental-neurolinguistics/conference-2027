@@ -108,6 +108,21 @@ nav {
   background: var(--teal);
   color: var(--white);
   padding: 85px 0;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 720px;
+  position: relative;
+  z-index: 2;
 }
 
 .label {
@@ -116,13 +131,14 @@ nav {
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--coral);
+  margin-bottom: 20px;
 }
 
 .hero h1 {
   font-size: clamp(32px, 5vw, 56px);
   line-height: 1.12;
   letter-spacing: -1.5px;
-  max-width: 900px;
+  max-width: 750px;
   margin: 20px 0;
 }
 
@@ -135,6 +151,7 @@ nav {
 
 .details span {
   background: var(--seafoam);
+  color: var(--teal);
   padding: 10px 16px;
   font-size: 13px;
   font-weight: bold;
@@ -146,12 +163,54 @@ nav {
   color: var(--teal);
 }
 
+/* BRAIN IMAGE */
+
 .hero-image {
+  flex: 0 0 34%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
   width: 100%;
-  height: 300px;
-  object-fit: cover;
-  border-radius: 12px;
-  margin-top: 20px;
+  max-width: 390px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 25px rgba(0, 0, 0, 0.18));
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .details {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 70%;
+    max-width: 260px;
+  }
+
 }
 
 /* =================================
@@ -507,25 +566,37 @@ footer a {
      HOMEPAGE
 ================================= -->
 
+
 <header class="hero">
   <div class="container">
 
-    <div class="label">
-      ICDN 2027 · International Conference on Developmental Neurolinguistics
-    </div>
+    <div class="hero-content">
 
-    <h1>
-      First International Conference on Developmental Neurolinguistics
-    </h1>
+      <div class="hero-text">
 
-    <div class="details">
-      <span>7–8 June 2027</span>
-      <span>Copenhagen, Denmark</span>
+        <div class="label">
+          ICDN 2027 · International Conference on Developmental Neurolinguistics
+        </div>
+
+        <h1>
+          First International Conference on Developmental Neurolinguistics
+        </h1>
+
+        <div class="details">
+          <span>7–8 June 2027</span>
+          <span>Copenhagen, Denmark</span>
+        </div>
+
+      </div>
+
+      <div class="hero-image">
+        <img src="brain.png" alt="Human brain illustration">
+      </div>
+
     </div>
 
   </div>
 </header>
-
 
 <main>
 
