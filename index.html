@@ -484,6 +484,91 @@ h2 {
   color: #D8E0EA;
 }
 
+
+/* =================================
+   VENUE & ACCOMMODATION
+================================= */
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 45px;
+}
+
+.hotel-card {
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 35px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.hotel-content h3 {
+  color: var(--teal);
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.hotel-location {
+  color: var(--coral);
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hotel-benefits {
+  padding-left: 20px;
+  margin: 20px 0;
+  line-height: 1.8;
+}
+
+.booking-code {
+  background: var(--seafoam);
+  color: var(--teal);
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin: 15px 0 8px;
+}
+
+.booking-deadline {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--coral);
+}
+
+.hotel-button {
+  display: inline-block;
+  background: var(--teal);
+  color: var(--white);
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 15px;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.hotel-button:hover {
+  background: var(--coral);
+  color: var(--teal);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hotel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hotel-card {
+    padding: 25px;
+  }
+}
+
 /* =================================
    12. FOOTER
 ================================= */
@@ -954,8 +1039,9 @@ footer a {
 </section>
 
 
+
 <!-- =================================
-     VENUE
+     VENUE & ACCOMMODATION
 ================================= -->
 
 <section id="venue">
@@ -963,13 +1049,78 @@ footer a {
 
     <div class="section-label">05 / Location</div>
 
-    <h2>Venue</h2>
+    <h2>Venue & Accommodation</h2>
 
     <p class="intro">
-      Copenhagen, Denmark.
-      Further information about the venue and accommodation
-      will be announced soon.
+      The conference will take place in Copenhagen, Denmark.
+      For participants travelling to Copenhagen, we have arranged
+      special accommodation offers at selected hotels.
     </p>
+
+    <div class="hotel-grid">
+
+      <!-- HOTEL 1 -->
+      <div class="hotel-card">
+
+        <div class="hotel-content">
+
+          <h3>Go Hotel City</h3>
+
+          <p class="hotel-location">Amager, Copenhagen</p>
+
+          <p>
+            Conference participants can benefit from an exclusive
+            discount when booking their stay at Go Hotel City.
+          </p>
+
+          <ul class="hotel-benefits">
+            <li><strong>10% discount</strong> on accommodation</li>
+            <li>Free cancellation until 14:00 the day before arrival</li>
+            <li>Breakfast available at an additional charge</li>
+            <li>Valid for stays from 6–9 June 2027</li>
+          </ul>
+
+          <p class="booking-code">
+            Booking code: <strong>ICDN2027</strong>
+          </p>
+
+          <p class="booking-deadline">
+            Book before 24 May 2027.
+          </p>
+
+          <a
+            href="https://app.mews.com/distributor/93385ebe-9f12-48b2-bef2-aac700b1be74?mewsVoucherCode=ICDN2027"
+            class="hotel-button"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book your stay
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- HOTEL 2 -->
+      <div class="hotel-card">
+
+        <div class="hotel-content">
+
+          <h3>Hotel 2</h3>
+
+          <p class="hotel-location">Copenhagen, Denmark</p>
+
+          <p>
+            Information about special accommodation rates and
+            booking conditions will be announced soon.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
 
   </div>
 </section>
